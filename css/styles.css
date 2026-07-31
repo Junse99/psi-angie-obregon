@@ -329,7 +329,7 @@ nav {
 
 .hero-buttons .btn {
     flex: 1 1 0;
-    max-width: 220px;
+    max-width: 230px;
     justify-content: center;
 }
 
@@ -413,9 +413,30 @@ nav {
     line-height: 1.8;
 }
 
+.about-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 28px;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: var(--lila-oscuro);
+}
+
+.about-subtitle::before {
+    content: '';
+    width: 20px;
+    height: 2px;
+    background: var(--lila-desaturado);
+}
+
 .about ul {
     list-style: none;
-    margin-top: 28px;
+    margin-top: 12px;
 }
 
 .about li {
@@ -573,6 +594,25 @@ nav {
     line-height: 1.7;
 }
 
+.services-note {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    padding: 38px 36px 34px;
+    border-radius: var(--radio-lg);
+    background: linear-gradient(135deg, rgba(224, 240, 229, 0.72) 0%, rgba(240, 230, 245, 0.72) 100%);
+    border: 1px solid rgba(166, 125, 184, 0.18);
+    box-shadow: var(--sombra-suave);
+    text-align: center;
+    position: relative;
+}
+
+.services-note p {
+    margin: 0;
+    color: var(--texto-secundario);
+    font-size: 0.97rem;
+    line-height: 1.85;
+}
+
 /* --- Experiencia / Stats --- */
 .experience {
     background: var(--lila-claro);
@@ -652,7 +692,7 @@ nav {
 
 .stat-item .stat-number {
     font-family: 'Playfair Display', serif;
-    font-size: 2.6rem;
+    font-size: 1.2rem;
     font-weight: 700;
     display: block;
     margin-bottom: 6px;
@@ -689,14 +729,15 @@ nav {
 
 .steps-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px;
-    margin-bottom: 48px;
+    max-width: 1080px;
+    margin: 0 auto 48px;
 }
 
 .step-card {
     background: var(--blanco);
-    padding: 40px 28px 32px;
+    padding: 30px 32px 24px;
     border-radius: var(--radio-lg);
     box-shadow: var(--sombra-suave);
     text-align: center;
@@ -835,6 +876,22 @@ nav {
     max-width: 520px;
     margin: 0 auto 36px;
     line-height: 1.8;
+}
+
+.cta-final .cta-disclaimer {
+    max-width: 760px;
+    margin: 20px auto 0;
+    padding: 12px 16px;
+    border-radius: var(--radio-sm);
+    border: 1px solid rgba(74, 122, 92, 0.24);
+    background: rgba(255, 255, 255, 0.62);
+    color: #4b5452;
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.cta-final .cta-disclaimer strong {
+    color: var(--verde-oscuro);
 }
 
 /* --- Footer --- */
